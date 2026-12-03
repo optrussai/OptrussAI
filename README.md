@@ -20,7 +20,7 @@ Optruss helps maintenance and reliability teams keep critical assets running. It
 - **Optruss Reliability**: predictive maintenance and anomaly detection
 - **Opti**: the AI assistant that works on your asset and work-order records
 
-**Free forever for 1 site and 5 users** → [optruss.com](https://optruss.com)
+**Learn more** → [optruss.com](https://optruss.com)
 
 ### Open source & open models
 
